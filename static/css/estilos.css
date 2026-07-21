@@ -1,0 +1,127 @@
+/* Estilos Generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    color: #333;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+}
+
+/* Menú Principal */
+.menu-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btn-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 180px;
+    height: 180px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn-menu:hover {
+    transform: scale(1.03);
+    opacity: 0.9;
+}
+
+.purple {
+    background-color: #9C27B0; /* Morado similar al diseño */
+}
+
+.green {
+    background-color: #8BC34A; /* Verde similar al diseño */
+}
+
+/* Formularios */
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+.btn-submit {
+    background-color: #007bff; /* Azul para calcular/verificar */
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.btn-submit:hover {
+    background-color: #0056b3;
+}
+
+/* Resultados */
+.resultado-box {
+    margin-top: 25px;
+    padding: 15px;
+    text-align: left;
+    border-top: 1px solid #eee;
+}
+
+.resultado-box p {
+    margin: 8px 0;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #007bff;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
